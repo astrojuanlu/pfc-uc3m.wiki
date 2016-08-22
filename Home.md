@@ -12,4 +12,4 @@ Priorities:
 * Finish `State` refactoring, including docs and examples https://github.com/poliastro/poliastro/pull/135
 * Study arglat computation, open corresponding issue?
 * Refactor propagation code so it's possible to simulate other initial conditions
-* Finish 3D plotting so we can plot the trajectory
+* Finish 3D plotting of segments so we can plot the trajectory https://github.com/poliastro/poliastro/issues/22
