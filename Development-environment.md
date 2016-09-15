@@ -3,9 +3,11 @@
 1. Install Anaconda Python 3.5 https://www.continuum.io/downloads#linux
 2. Create a new virtual environment:
 
-`$ conda create -n poliastro35 python=3.5`
-`$ source activate poliastro35`
-`(poliastro35) $`
+```bash
+$ conda create -n poliastro35 python=3.5
+$ source activate poliastro35
+(poliastro35) $
+```
 
 3. Install required packages
 
@@ -17,9 +19,11 @@
 
 4b. _Using git_: Clone latest poliastro development version and install it in develop mode
 
-`(poliastro35) $ git clone https://github.com/poliastro/poliastro.git`
-`(poliastro35) $ cd poliastro`
-`(poliastro35) $ pip install -e .`
+```bash
+(poliastro35) $ git clone https://github.com/poliastro/poliastro.git
+(poliastro35) $ cd poliastro
+(poliastro35) $ pip install -e .
+```
 
 5a. _No git_: Download latest development version of the project from https://github.com/Juanlu001/pfc-uc3m/archive/master.zip
 
@@ -29,5 +33,7 @@
 
 6. Run tests
 
-`(poliastro35) $ cd pfc-uc3m`
+```bash
+(poliastro35) $ cd pfc-uc3m
 (poliastro35) $ py.test .
+```
