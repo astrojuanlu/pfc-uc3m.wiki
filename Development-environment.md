@@ -1,6 +1,7 @@
 ## Linux
 
 ~1. Install Anaconda Python 3.5 https://www.continuum.io/downloads#linux
+
 ~2. Create a new virtual environment:
 
 ```bash
