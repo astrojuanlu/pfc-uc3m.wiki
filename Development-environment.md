@@ -13,11 +13,12 @@ $ source activate poliastro35
 
 `(poliastro35) $ conda install numpy scipy matplotlib numba astropy pytest`
 
-4a. _No git_: Install poliastro current development version
+4. Install poliastro
+  4.1. _No git_: Install poliastro current development version
 
 `(poliastro35) $ pip install git+https://github.com/poliastro/poliastro.git`
 
-4b. _Using git_: Clone latest poliastro development version and install it in develop mode
+  4.2. _Using git_: Clone latest poliastro development version and install it in develop mode
 
 ```bash
 (poliastro35) $ git clone https://github.com/poliastro/poliastro.git
@@ -25,9 +26,10 @@ $ source activate poliastro35
 (poliastro35) $ pip install -e .
 ```
 
-5a. _No git_: Download latest development version of the project from https://github.com/Juanlu001/pfc-uc3m/archive/master.zip
+5. Download the project
+  5.1. _No git_: Download latest development version of the project from https://github.com/Juanlu001/pfc-uc3m/archive/master.zip
 
-5b. _Using git_: Clone latest development version of the project
+  5.2. _Using git_: Clone latest development version of the project
 
 `(poliastro35) $ git clone https://github.com/Juanlu001/pfc-uc3m.git`
 
