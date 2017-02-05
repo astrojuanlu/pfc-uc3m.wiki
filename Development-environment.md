@@ -20,7 +20,7 @@ $ source activate pfc36
 (pfc36) $ pip install git+https://github.com/poliastro/poliastro.git  # Will install latest poliastro
 ```
 
-~5. Run tests
+~5. Run tests (~10 minutes)
 
 ```bash
 (pfc36) $ cd pfc-uc3m
