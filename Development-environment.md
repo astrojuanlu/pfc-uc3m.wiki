@@ -2,43 +2,27 @@
 
 ~1. Install Anaconda Python 3.5 https://www.continuum.io/downloads#linux
 
-~2. Create a new virtual environment:
+~2. Download latest development version of the project from https://github.com/Juanlu001/pfc-uc3m/archive/master.zip
+
+~3. Create the virtual environment:
 
 ```bash
-$ conda create -n poliastro35 python=3.5
-$ source activate poliastro35
-(poliastro35) $
+$ cd pfc-uc3m
+$ conda env create  # Will read environment.yml
+$ source activate pfc36
+(pfc36) $
 ```
 
-~3. Install required packages
-
-`(poliastro35) $ conda install numpy scipy matplotlib numba astropy pytest`
-
-~4. Install poliastro
-
-~4.a. _No git_: Install poliastro current development version
-
-`(poliastro35) $ pip install git+https://github.com/poliastro/poliastro.git`
-
-~4.b. _Using git_: Clone latest poliastro development version and install it in develop mode
+~4. Install extra packages
 
 ```bash
-(poliastro35) $ git clone https://github.com/poliastro/poliastro.git
-(poliastro35) $ cd poliastro
-(poliastro35) $ pip install -e .
+(pfc36) $ conda install jplephem -c conda-forge
+(pfc36) $ pip install git+https://github.com/poliastro/poliastro.git  # Will install latest poliastro
 ```
 
-~5. Download the project
-
-~5.a. _No git_: Download latest development version of the project from https://github.com/Juanlu001/pfc-uc3m/archive/master.zip
-
-~5.b. _Using git_: Clone latest development version of the project
-
-`(poliastro35) $ git clone https://github.com/Juanlu001/pfc-uc3m.git`
-
-~6. Run tests
+~5. Run tests
 
 ```bash
-(poliastro35) $ cd pfc-uc3m
-(poliastro35) $ py.test .
+(pfc36) $ cd pfc-uc3m
+(pfc36) $ pytest
 ```
