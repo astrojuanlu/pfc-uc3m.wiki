@@ -1,6 +1,6 @@
 ## Linux
 
-~1. Install Anaconda Python 3.5 https://www.continuum.io/downloads#linux
+~1. Install Anaconda Python 3.6 https://www.continuum.io/downloads#linux
 
 ~2. Download latest development version of the project from https://github.com/Juanlu001/pfc-uc3m/archive/master.zip
 
