@@ -16,7 +16,7 @@ $ source activate pfc36
 ~4. Install extra packages
 
 ```bash
-(pfc36) $ conda install jplephem -c conda-forge
+(pfc36) $ conda install jplephem tqdm -c conda-forge
 (pfc36) $ pip install git+https://github.com/poliastro/poliastro.git  # Will install latest poliastro
 ```
 
