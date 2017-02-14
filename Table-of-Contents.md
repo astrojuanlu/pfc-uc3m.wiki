@@ -33,7 +33,6 @@
     3. Combined eccentricity and inclination change
 4. Conclusions
   1. Areas of improvement
-  2. Suitability as initial guess _(do we want to include this?)_
   3. Availability of test cases
 
 A. Reference frames
