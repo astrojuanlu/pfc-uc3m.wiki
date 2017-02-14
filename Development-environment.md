@@ -17,12 +17,12 @@ $ source activate pfc36
 
 ```bash
 (pfc36) $ cd pfc-uc3m
-(pfc36) $ pytest
+(pfc36) $ pytest -vvv
 ```
 
 To run them in parallel (~4 minutes with multi-core CPU):
 
 ```bash
 (pfc36) $ conda install pytest-xdist -c conda-forge
-(pfc36) $ pytest -n auto
+(pfc36) $ pytest -n auto -vvv
 ```
