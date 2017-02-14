@@ -4,11 +4,13 @@
   1. Space propulsion
     1. History
     2. Methods
-  2. The disturbed two-body problem
+  2. The disturbed ( _perturbed_ or _controlled_ ) two-body problem
   3. Trajectory optimization
   4. Numerical techniques
   5. Orbital mechanics software
     1. poliastro
+  6. Contribution of this Master thesis
+
 2. Methodology
   1. Cases in study
   2. Planar maneuvers
@@ -31,7 +33,7 @@
     3. Combined eccentricity and inclination change
 4. Conclusions
   1. Areas of improvement
-  2. Suitability as initial guess
+  2. Suitability as initial guess _(do we want to include this?)_
   3. Availability of test cases
 
 A. Reference frames
