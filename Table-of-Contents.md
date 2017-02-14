@@ -1,3 +1,5 @@
+## Table of Contents
+
 1. Introduction
   1. Space propulsion
     1. History
@@ -35,6 +37,8 @@
 A. Reference frames
 
 B. Source code
+
+## Model discussion
 
 For each model, discuss:
 
