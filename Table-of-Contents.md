@@ -35,3 +35,13 @@
 A. Reference frames
 
 B. Source code
+
+For each model, discuss:
+
+* Hypotheses, derivation
+* Visualization of guidance law
+* Analytical solution, plots
+* Analytical evolution, plots (if available)
+  - Difference between this and numerical solution, plots
+* Corner cases (if any)
+* Evolution of non-affected elements
