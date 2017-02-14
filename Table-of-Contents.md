@@ -4,7 +4,7 @@
   1. Space propulsion
     1. History
     2. Methods
-  2. The disturbed ( _perturbed_ or _controlled_ ) two-body problem
+  2. The perturbed two-body problem
   3. Trajectory optimization
   4. Numerical techniques
   5. Orbital mechanics software
