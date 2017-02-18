@@ -1,3 +1,5 @@
+# Study of analytical solutions for low-thrust trajectories
+
 ## Table of Contents
 
 1. Introduction
