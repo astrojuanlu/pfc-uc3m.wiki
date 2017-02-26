@@ -20,8 +20,7 @@
     3. Argument of periapsis change
   4. Non planar maneuvers
     1. Combined semimajor axis and inclination change
-    2. Combined semimajor axis and inclination change with limited semimajor axis
-    3. Combined eccentricity and inclination change
+    2. Combined eccentricity and inclination change
 3. Results
   1. Planar maneuvers
     1. Semimajor axis change
@@ -29,8 +28,7 @@
     3. Argument of periapsis change
   2. Non planar maneuvers
     1. Combined semimajor axis and inclination change
-    2. Combined semimajor axis and inclination change with limited semimajor axis
-    3. Combined eccentricity and inclination change
+    2. Combined eccentricity and inclination change
 4. Conclusions
   1. Areas of improvement
   3. Availability of test cases
